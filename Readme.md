@@ -264,3 +264,4 @@ Vendor-ID = 0x2E8A
 | 0x10F2 | simplexion GmbH | FADEC | https://continentaldiesel.com/cd-135/ |
 | 0x10F4 | Canarin | Canarin Fub | in fabrication yet |
 | 0x10F5 | Kinoshita Laboratory | Kinoshita Lab's products | ONE OF THE EXAMPLE: https://github.com/kinoshita-lab/StemsMIDI |
+| 0x10F6 | The Whaley Group | MicArray USB microphone | https://github.com/gregory-whaley/micarray |
